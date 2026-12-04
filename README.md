@@ -1,6 +1,6 @@
 # 💫 About Me:
 I'm a full stack computer developer 👷‍♀️
-I'm currently learning html,java script,python and css
+
 
 
 
